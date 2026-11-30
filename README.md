@@ -47,7 +47,7 @@ Depending on the subject, this repository may include work using:
 - Jupyter Notebook
 - NumPy & Pandas
 - Scikit-learn
-- sparql query
+- sparql query / Apache Jena Fuseki
 - Cisco Packet Tracer
 - Git & GitHub
 
