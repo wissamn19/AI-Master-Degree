@@ -24,7 +24,7 @@ Each chapter includes:
 
 - Introduction to Machine Learning and its fundamentals.
 - Different domains and applications of Machine Learning.
-- Supervised, Unsupervised, and Reinforcement Learning.
+- Supervised, Unsupervised learning.
 - Introduction to Machine Learning algorithms.
 - Decision Trees: concepts, construction, and working principles.
 
