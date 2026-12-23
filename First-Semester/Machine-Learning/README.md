@@ -37,7 +37,6 @@ This section focuses on applying Machine Learning concepts through practical exe
 For each practical assignment (TP), you will find:
 - **Detailed Solutions:** Step-by-step explanations of the proposed exercises.
 - **Implementations:** Practical applications of Machine Learning concepts and algorithms.
-- **Decision Trees:** Building, training, and understanding Decision Tree models.
 - **Experiments & Visualizations:** Exploring datasets and analyzing model behavior.
 - **Learning Objectives:** The main concepts and skills covered by each practical assignment.
 
